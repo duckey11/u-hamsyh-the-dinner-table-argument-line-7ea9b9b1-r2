@@ -7,7 +7,7 @@ No external dependencies, no network, no file reads, no randomness.
 
 from pathlib import Path
 
-ENTRY = "I eat dessert first at dinner because the roast my uncle spent five hours on is just the wait for cake."
+ENTRY = "I eat dessert first at dinner because the roast my uncle spent five hours on is just the opening act for cake."
 
 
 def main():
